@@ -19,7 +19,7 @@ const CONFIG = {
   //    Used to tell whether n8n is up, so the offline panel can show.
   statusUrl: 'https://n8n.naivegeek.xyz/webhook/portfolio-chat-status',
 
-  n8nChatVersion: '1.41.2',   // pinned on purpose; bump deliberately
+  n8nChatVersion: '2.4.1',   // pinned on purpose; bump deliberately
   streaming: true,            // enable streaming responses
   statusTimeoutMs: 5000,      // no answer within 5s = offline
   recheckEveryMs: 30000,      // re-check while the window is open
